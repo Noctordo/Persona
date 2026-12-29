@@ -1,16 +1,21 @@
-# Persona
+# Persona · 妙妙屋 X
 
-基于 [yyhhyyyyyy/selfproxy](https://github.com/yyhhyyyyyy/selfproxy) 的个人配置，规则由 [Ordo](https://ordo.q9m3.com/) 提供。
+[Clash / Mihomo V3 模板](MMWX/Persona.yaml) · [妙妙屋 X 模板文档](https://miaomiaowux.com/docs/templates/) · [Ordo 规则目录](https://ordo.q9m3.com/)
 
-| 客户端 | 配置 |
-| --- | --- |
-| Mihomo | [单订阅](Mihomo/mihomo_single.yaml) · [多订阅](Mihomo/mihomo_multi.yaml) |
-| Surge | [macOS](Surge/Surge-Mac.conf) · [iOS](Surge/Surge-iOS.conf) |
+1. 在「系统设置 → 功能」启用新模板系统，选择 V3。
+2. 打开「模板管理」，选择 Clash，创建模板并从链接导入，命名为 Persona。
 
-下载到本地后，将 Mihomo 的「替换订阅链接」或 Surge 的 `https://example.invalid/subscription` 换成自己的订阅地址。仓库公开，请勿提交真实订阅、口令或密钥。
+```text
+https://raw.githubusercontent.com/Noctordo/Persona/mmwx/MMWX/Persona.yaml
+```
 
-默认关闭 Mihomo 局域网共享和 Surge HTTP API。保留上游策略组和分流顺序。Mihomo 的[扩展脚本和更新说明](Mihomo/README.md)按需使用。
+3. 在预览中确认节点、代理组和 21 个规则提供方。若无法访问 GitHub Raw，可下载 YAML 上传。
+4. 在「订阅管理」的「V3 模板」列绑定 Persona。绑定将替换原订阅的规则配置，建议先用测试订阅。客户端使用妙妙屋 X 生成的订阅链接。
 
-## 同步
+节点和代理集合由妙妙屋 X 注入。无需在模板中填写机场地址。按节点名匹配香港、日本、新加坡、美国和台湾。无匹配地区时可选「全部节点」。流媒体首选美国测速组，也可改选「🎯节点选择」。从链接导入后，仓库更新时请检查并更新已保存的模板。
 
-在 `main` 使用 GitHub 的 Sync fork 更新上游，然后在本仓库将 `main` 合入 `dev`，复核规则域名与本地设置。个人改动只提交到 `dev`。
+## 来源
+
+基于 [Persona dev](https://github.com/Noctordo/Persona/tree/dev) 的 Mihomo 配置改写，源自 [yyhhyyyyyy/selfproxy](https://github.com/yyhhyyyyyy/selfproxy)。保留 Fake IP、TUN 设置、分流顺序与 Ordo 规则地址。原客户端文件仍在原目录。仅 MMWX/Persona.yaml 用于 V3 导入。
+
+main 保留 GitHub 原生同步，dev 维护个人配置，mmwx 单独维护本模板。
