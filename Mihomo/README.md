@@ -60,7 +60,7 @@ proxy-providers:
 
 脚本入口在 `auto_update_config/`，熟悉 Python 的用户可自行调整流程。不熟悉脚本的用户可直接参考以下链接补全内容：
 
-- `https://ruleset.skk.moe/Internal/clash_nameserver_policy.yaml`
+- `https://ordo.q9m3.com/Internal/clash_nameserver_policy.yaml`
 
 ## 扩展脚本
 
@@ -99,10 +99,3 @@ rules:
 
 感谢所有给予帮助与建议的朋友。
 
----
-
-## 自用机场（AFF）
-
-- 自己长期使用的机场，可按需订阅。[FlowerCloud](https://s.iyyh.net/flower)
-
----

@@ -68,7 +68,7 @@ class FetchTests(unittest.TestCase):
     def test_remote_state_caches_fake_ip_filter(self) -> None:
         session = DummySession(
             {
-                "https://ruleset.skk.moe/Internal/clash_fake_ip_filter.yaml": {
+                "https://ordo.q9m3.com/Internal/clash_fake_ip_filter.yaml": {
                     "dns": {"fake-ip-filter": ["one", "two"]}
                 }
             }
@@ -81,7 +81,7 @@ class FetchTests(unittest.TestCase):
     def test_remote_state_validates_script_payload(self) -> None:
         session = DummySession(
             {
-                "https://ruleset.skk.moe/Internal/clash_nameserver_policy.yaml": {
+                "https://ordo.q9m3.com/Internal/clash_nameserver_policy.yaml": {
                     "dns": {"nameserver-policy": {"rule-set:test": "system"}},
                     "hosts": {"example.test": "127.0.0.1"},
                     "rule-providers": {"test": {"type": "http"}},

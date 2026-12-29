@@ -1,8 +1,8 @@
 from pathlib import Path
 
-FAKE_IP_FILTER_URL = "https://ruleset.skk.moe/Internal/clash_fake_ip_filter.yaml"
+FAKE_IP_FILTER_URL = "https://ordo.q9m3.com/Internal/clash_fake_ip_filter.yaml"
 NAMESERVER_POLICY_URL = (
-    "https://ruleset.skk.moe/Internal/clash_nameserver_policy.yaml"
+    "https://ordo.q9m3.com/Internal/clash_nameserver_policy.yaml"
 )
 REQUEST_TIMEOUT_SECONDS = 20
 REQUEST_RETRY_TOTAL = 3

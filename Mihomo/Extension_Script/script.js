@@ -78,7 +78,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_alibaba": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_alibaba.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/alibaba.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/alibaba.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -86,7 +86,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_tencent": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_tencent.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/tencent.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/tencent.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -94,7 +94,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_bilibili": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_bilibili.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/bilibili.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/bilibili.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -102,7 +102,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_xiaomi": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_xiaomi.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/xiaomi.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/xiaomi.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -110,7 +110,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_bytedance": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_bytedance.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/bytedance.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/bytedance.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -118,7 +118,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_baidu": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_baidu.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/baidu.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/baidu.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -126,7 +126,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_qihoo360": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_qihoo360.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/qihoo360.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/qihoo360.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -134,7 +134,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_hotspot_captive_portal": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_hotspot_captive_portal.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/hotspot_captive_portal.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/hotspot_captive_portal.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -142,7 +142,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_lan_without_real_ip": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_lan_without_real_ip.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/lan_without_real_ip.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/lan_without_real_ip.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -150,7 +150,7 @@ const GENERATED_RULE_PROVIDERS = {
     "mihomo_nameserver_policy_lan_with_realip": {
         "type": "http",
         "path": "./sukkaw_ruleset/mihomo_nameserver_policy_lan_with_realip.txt",
-        "url": "https://ruleset.skk.moe/Internal/mihomo_nameserver_policy/lan_with_realip.txt",
+        "url": "https://ordo.q9m3.com/Internal/mihomo_nameserver_policy/lan_with_realip.txt",
         "behavior": "classical",
         "format": "text",
         "interval": 43200
@@ -162,7 +162,7 @@ const GENERATED_RULE_PROVIDERS = {
 function overwriteBasicOptions(params) {
     const otherOptions = {
         "mixed-port": 7897,
-        "allow-lan": true,
+        "allow-lan": false,
         mode: "rule",
         "log-level": "warning",
         ipv6: false,
@@ -499,7 +499,7 @@ function overwriteRules(params) {
         cdn_domainset: {
             type: "http",
             behavior: "domain",
-            url: "https://ruleset.skk.moe/Clash/domainset/cdn.txt",
+            url: "https://ordo.q9m3.com/Clash/domainset/cdn.txt",
             path: "./rule_set/sukkaw_ruleset/cdn_domainset.txt",
             interval: 43200,
             format: "text",
@@ -508,7 +508,7 @@ function overwriteRules(params) {
         cdn_non_ip: {
             type: "http",
             behavior: "domain",
-            url: "https://ruleset.skk.moe/Clash/non_ip/cdn.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/cdn.txt",
             path: "./rule_set/sukkaw_ruleset/cdn_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -518,7 +518,7 @@ function overwriteRules(params) {
         stream_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/stream.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/stream.txt",
             path: "./rule_set/sukkaw_ruleset/stream_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -527,7 +527,7 @@ function overwriteRules(params) {
         stream_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/ip/stream.txt",
+            url: "https://ordo.q9m3.com/Clash/ip/stream.txt",
             path: "./rule_set/sukkaw_ruleset/stream_ip.txt",
             interval: 43200,
             format: "text",
@@ -537,7 +537,7 @@ function overwriteRules(params) {
         ai_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/ai.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/ai.txt",
             path: "./rule_set/sukkaw_ruleset/ai_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -547,7 +547,7 @@ function overwriteRules(params) {
         telegram_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/telegram.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/telegram.txt",
             path: "./rule_set/sukkaw_ruleset/telegram_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -556,7 +556,7 @@ function overwriteRules(params) {
         telegram_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/ip/telegram.txt",
+            url: "https://ordo.q9m3.com/Clash/ip/telegram.txt",
             path: "./rule_set/sukkaw_ruleset/telegram_ip.txt",
             interval: 43200,
             format: "text",
@@ -566,7 +566,7 @@ function overwriteRules(params) {
         apple_cdn: {
             type: "http",
             behavior: "domain",
-            url: "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt",
+            url: "https://ordo.q9m3.com/Clash/domainset/apple_cdn.txt",
             path: "./rule_set/sukkaw_ruleset/apple_cdn.txt",
             interval: 43200,
             format: "text",
@@ -575,7 +575,7 @@ function overwriteRules(params) {
         apple_services: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/apple_services.txt",
             path: "./rule_set/sukkaw_ruleset/apple_services.txt",
             interval: 43200,
             format: "text",
@@ -584,7 +584,7 @@ function overwriteRules(params) {
         apple_cn_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/apple_cn.txt",
             path: "./rule_set/sukkaw_ruleset/apple_cn_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -594,7 +594,7 @@ function overwriteRules(params) {
         microsoft_cdn_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/microsoft_cdn.txt",
             path: "./rule_set/sukkaw_ruleset/microsoft_cdn_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -603,7 +603,7 @@ function overwriteRules(params) {
         microsoft_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/microsoft.txt",
             path: "./rule_set/sukkaw_ruleset/microsoft_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -613,7 +613,7 @@ function overwriteRules(params) {
         download_domainset: {
             type: "http",
             behavior: "domain",
-            url: "https://ruleset.skk.moe/Clash/domainset/download.txt",
+            url: "https://ordo.q9m3.com/Clash/domainset/download.txt",
             path: "./rule_set/sukkaw_ruleset/download_domainset.txt",
             interval: 43200,
             format: "text",
@@ -622,7 +622,7 @@ function overwriteRules(params) {
         download_non_ip: {
             type: "http",
             behavior: "domain",
-            url: "https://ruleset.skk.moe/Clash/non_ip/download.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/download.txt",
             path: "./rule_set/sukkaw_ruleset/download_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -632,7 +632,7 @@ function overwriteRules(params) {
         lan_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/lan.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/lan.txt",
             path: "./rule_set/sukkaw_ruleset/lan_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -641,7 +641,7 @@ function overwriteRules(params) {
         lan_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/ip/lan.txt",
+            url: "https://ordo.q9m3.com/Clash/ip/lan.txt",
             path: "./rule_set/sukkaw_ruleset/lan_ip.txt",
             interval: 43200,
             format: "text",
@@ -650,7 +650,7 @@ function overwriteRules(params) {
         domestic_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/domestic.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/domestic.txt",
             path: "./rule_set/sukkaw_ruleset/domestic_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -659,7 +659,7 @@ function overwriteRules(params) {
         direct_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/direct.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/direct.txt",
             path: "./rule_set/sukkaw_ruleset/direct_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -668,7 +668,7 @@ function overwriteRules(params) {
         global_non_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/non_ip/global.txt",
+            url: "https://ordo.q9m3.com/Clash/non_ip/global.txt",
             path: "./rule_set/sukkaw_ruleset/global_non_ip.txt",
             interval: 43200,
             format: "text",
@@ -677,7 +677,7 @@ function overwriteRules(params) {
         domestic_ip: {
             type: "http",
             behavior: "classical",
-            url: "https://ruleset.skk.moe/Clash/ip/domestic.txt",
+            url: "https://ordo.q9m3.com/Clash/ip/domestic.txt",
             path: "./rule_set/sukkaw_ruleset/domestic_ip.txt",
             interval: 43200,
             format: "text",
@@ -686,7 +686,7 @@ function overwriteRules(params) {
         china_ip: {
             type: "http",
             behavior: "ipcidr",
-            url: "https://ruleset.skk.moe/Clash/ip/china_ip.txt",
+            url: "https://ordo.q9m3.com/Clash/ip/china_ip.txt",
             path: "./rule_set/sukkaw_ruleset/china_ip.txt",
             interval: 43200,
             format: "text",
