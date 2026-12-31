@@ -63,15 +63,13 @@ sniffer:
   - +.push.apple.com
 tun:
   enable: true
-  stack: system
-  device: Ethernet99
+  stack: mixed
   auto-route: true
   auto-detect-interface: true
   dns-hijack:
   - any:53
   - tcp://any:53
   strict-route: true
-  mtu: 1500
 proxies: null
 proxy-groups:
 - name: 节点选择
